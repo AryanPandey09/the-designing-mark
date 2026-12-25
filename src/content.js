@@ -3,7 +3,7 @@
 
    Everything below is placeholder: names, texts and pictures. To use your own
    pictures, put them in /public/work and write the path, for example
-     cover: "/work/saanjh/cover.jpg"
+     cover: "work/saanjh/cover.jpg"   (no slash in front)
    --------------------------------------------------------------------------- */
 
 /* Contact details. A social link only appears in the footer once it has a url. */

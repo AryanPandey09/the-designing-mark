@@ -1,5 +1,5 @@
 /* ==========================================================================
-   06 · Contact / footer — the page ends on ink. The footer is uncovered like
+   05 · Contact / footer — the page ends on ink. The footer is uncovered like
    a curtain (it rises slower than the page), the big line rises, and the
    wordmark returns at the very bottom, letter by letter, with the logo blinking
    — the site opens and closes on the same eye.

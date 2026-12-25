@@ -13,7 +13,6 @@ import { featured, archive, site } from "./content.js";
 import { Studio } from "./studio.js";
 import { Work } from "./work.js";
 import { Archive } from "./archive.js";
-import { Scatter } from "./scatter.js";
 import { Footer } from "./footer.js";
 import { Projects } from "./project.js";
 import { Menu } from "./menu.js";
@@ -379,7 +378,6 @@ async function init() {
   Studio({ reduce, fine });
   Work({ reduce });
   Archive({ reduce, fine });
-  Scatter({ reduce, fine, clearCursor: () => cursor?.clear() });
   Footer({ reduce, lenis });
 
   const project = Projects({

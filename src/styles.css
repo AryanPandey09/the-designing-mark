@@ -613,7 +613,7 @@ p, h1, h2, dl, dd, dt, figure { margin: 0; }
 }
 
 /* ==========================================================================
-   06 · Contact / footer — the page ends on ink
+   05 · Contact / footer — the page ends on ink
    ========================================================================== */
 .foot {
   --muted: rgba(242, 238, 231, .5);
@@ -630,7 +630,7 @@ p, h1, h2, dl, dd, dt, figure { margin: 0; }
 .foot__cta > * { grid-column: 2; }
 .foot__kicker { font-size: 13px; margin: 0 0 18px; }
 .foot__title { margin: 0; font: 400 clamp(52px, 9.2vw, 170px)/.9 var(--display); letter-spacing: -.06em; }
-.foot__title .line { padding-bottom: .05em; }
+.foot__title .line { padding-bottom: .16em; margin-bottom: -.11em; } /* room for the tail of the y */
 .foot__title .dot { width: .14em; height: .14em; margin-left: .04em; }
 
 .foot__actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 28px; margin-top: 7vh; }
@@ -770,41 +770,6 @@ p, h1, h2, dl, dd, dt, figure { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
 
 /* ==========================================================================
-   05 · Approach — scatter type
-   ========================================================================== */
-.scatter { position: relative; }
-.scatter.is-live { height: 480vh; }
-.scatter__stage {
-  position: relative; display: flex; flex-direction: column;
-  min-height: 100svh; padding: 14px var(--pad) 28px; overflow: clip;
-}
-.scatter.is-live .scatter__stage {
-  position: sticky; top: 0; height: 100svh;
-  user-select: none; -webkit-user-select: none; touch-action: pan-y;
-}
-.scatter__stage.is-holding { cursor: grabbing; }
-.scatter__title {
-  margin: auto 0; padding: 6vh 0; display: grid; align-items: center;
-  font: 400 clamp(40px, 6vw, 116px)/1.02 var(--display); letter-spacing: -.055em;
-}
-.is-live .scatter__line { grid-area: 1 / 1; }
-.scatter__word { display: inline-block; white-space: nowrap; }
-.scatter__char { display: inline-block; }
-.scatter__title .dot { width: .14em; height: .14em; margin-left: .06em; }
-.scatter__slot { visibility: hidden; }
-
-.scatter__mark { display: block; width: clamp(150px, 25vh, 260px); aspect-ratio: 207 / 208; margin-bottom: 6vh; }
-.scatter__mark svg { display: block; width: 100%; height: 100%; overflow: visible; }
-.is-live .scatter__mark {
-  position: absolute; left: 50%; top: 50%; margin: 0; z-index: 2; visibility: hidden;
-  translate: -50% -50%;
-}
-.scatter__outro { display: grid; grid-template-columns: 13vw minmax(0, 430px) 1fr; align-items: end; line-height: 1.5; }
-.scatter__outro > p { grid-column: 2; }
-.scatter__outro > .line { justify-self: end; }
-.is-live .scatter__stage:not(.is-ended) .scatter__outro { pointer-events: none; }
-
-/* ==========================================================================
    Project pages
    ========================================================================== */
 :root { --case-h: 64svh; }
@@ -931,11 +896,6 @@ p, h1, h2, dl, dd, dt, figure { margin: 0; }
   :root { --case-h: 56svh; }
   .nav__cta { display: none; }
   .nav__menu { display: block; justify-self: end; }
-  .scatter.is-live { height: 420vh; }
-  .scatter__title { font-size: clamp(38px, 12vw, 92px); }
-  .scatter__outro { grid-template-columns: 1fr; gap: 14px; }
-  .scatter__outro > p { grid-column: 1; max-width: 330px; }
-  .scatter__outro > .line { justify-self: start; }
   .case__bar { grid-template-columns: 1fr auto; }
   .case__mid { display: none; }
   .case__head, .case__note, .case__made { grid-template-columns: 1fr; }
