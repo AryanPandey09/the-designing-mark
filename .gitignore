@@ -1,0 +1,25 @@
+# installed packages and build output (recreated by npm install / npm run build)
+node_modules/
+dist/
+
+# private settings, passwords and keys: never upload these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*secret*.json
+
+# local tools and old design versions
+.claude/
+.vscode/
+.idea/
+_archive/
+
+# system files and logs
+.DS_Store
+Thumbs.db
+*.log

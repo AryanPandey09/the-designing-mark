@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>history.scrollRestoration = "manual";</script>
+  <title>The Designing Mark — Independent Design Studio</title>
+  <meta name="description" content="The Designing Mark is an independent design studio working across brand identity, digital and motion." />
+  <meta name="theme-color" content="#F2EEE7" />
+  <link rel="icon" type="image/png" href="/brand/logo-ink.png" />
+  <link rel="preload" as="image" href="/brand/logo-ink.png" />
+</head>
+<body class="is-loading">
+
+  <!-- ── Loader: the logo waits for the work, then takes its seat in the nav ── -->
+  <div class="loader" aria-hidden="true">
+    <span class="loader__name">The Designing Mark</span>
+    <span class="loader__count" data-count>000</span>
+  </div>
+  <img class="loader-logo" src="/brand/logo-ink.png" alt="" aria-hidden="true" data-loader-logo />
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__label" data-cursor-label></span></div>
+
+  <main>
+  <div class="hero" id="top">
+
+    <!-- ── Nav ─────────────────────────────────────────── -->
+    <header class="nav" data-nav>
+      <a class="nav__brand" href="#top" aria-label="The Designing Mark — home">
+        <img class="nav__logo" src="/brand/logo-ink.png" alt="" width="32" height="32" data-nav-logo />
+        <span class="nav__name line"><span>The Designing Mark</span></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#work" class="roll" data-nav-item><span data-text="Work">Work</span><sup>12</sup></a>
+        <a href="#studio" class="roll" data-nav-item><span data-text="Studio">Studio</span></a>
+        <a href="#archive" class="roll" data-nav-item><span data-text="Archive">Archive</span></a>
+        <a href="#approach" class="roll" data-nav-item><span data-text="Approach">Approach</span></a>
+        <a href="#contact" class="roll" data-nav-item><span data-text="Contact">Contact</span></a>
+      </nav>
+
+      <a class="nav__cta" href="#contact" data-nav-item>
+        <span class="roll"><span data-text="Start a project">Start a project</span></span>
+        <i class="nav__arrow" aria-hidden="true">↗</i>
+      </a>
+      <button class="nav__menu" type="button" data-menu-open aria-expanded="false" aria-controls="menu" data-nav-item>Menu</button>
+    </header>
+
+    <!-- ── Archive film strip ──────────────────────────── -->
+    <section class="strip" aria-label="Image archive" data-cursor="Drag or open">
+      <div class="strip__lid" data-lid>
+        <div class="strip__viewport" data-strip>
+          <div class="strip__track" data-track></div>
+        </div>
+        <!-- eyelids: two paper panels that part to reveal the work (transform-only, so it stays smooth) -->
+        <i class="lid lid--t" aria-hidden="true" data-lid-t></i>
+        <i class="lid lid--b" aria-hidden="true" data-lid-b></i>
+        <i class="lid__line" aria-hidden="true" data-lid-line></i>
+      </div>
+      <p class="strip__label strip__label--l" data-strip-ui>Archive <span data-archive-total></span></p>
+      <p class="strip__label strip__label--r" data-strip-ui><span class="arrow">←</span> Drag <span class="arrow">→</span></p>
+    </section>
+
+    <div class="divider" aria-hidden="true" data-divider><i class="divider__thumb" data-scrub></i></div>
+
+    <!-- ── Studio + featured project ───────────────────── -->
+    <section class="base">
+      <div class="base__studio">
+        <div class="studio__top">
+          <p class="studio__label line"><span>Studio</span></p>
+          <dl class="studio__meta">
+            <div><dt class="line"><span>Independent design studio</span></dt><dd class="line muted"><span>Identity, Digital &amp; Motion</span></dd></div>
+            <div><dt class="line"><span>Based in India</span></dt><dd class="line muted"><span><time data-clock>--:--</time> IST</span></dd></div>
+            <div><dt class="line"><span><i class="pulse" aria-hidden="true"></i>Now booking</span></dt><dd class="line muted"><span>Q1 — 2027</span></dd></div>
+          </dl>
+        </div>
+
+        <h1 class="wordmark" aria-label="The Designing Mark" data-wordmark>
+          <span class="wordmark__light" aria-hidden="true" data-split>The Designing</span>
+          <span class="wordmark__bold" aria-hidden="true" data-split>Mark</span><i class="wordmark__dot" aria-hidden="true" data-dot></i>
+        </h1>
+      </div>
+
+      <article class="card" aria-label="Featured project" data-card data-cursor="View case ↗">
+        <div class="card__inner" data-card-inner>
+          <a class="card__open" href="?project=saanjh" data-project="saanjh" aria-label="Open project"></a>
+          <header class="card__head">
+            <span class="line"><span>Featured Project</span></span>
+            <button class="card__count line" type="button" data-next aria-label="Next featured project">
+              <span><b data-f="index">01</b> / <b data-f="total">03</b></span>
+            </button>
+          </header>
+          <div class="card__rule"><i data-progress></i></div>
+
+          <div class="card__body">
+            <figure class="card__thumb" data-thumb data-frame></figure>
+            <div class="card__text">
+              <p class="card__kind line muted"><span data-f="kind"></span></p>
+              <h2 class="card__name"><span class="line"><span data-f="name"></span></span></h2>
+              <p class="card__services">
+                <span class="line muted"><span data-f="services"></span></span>
+                <span class="line muted"><span data-f="year"></span></span>
+              </p>
+            </div>
+          </div>
+
+          <p class="card__desc" data-f="desc"></p>
+        </div>
+      </article>
+    </section>
+  </div>
+
+  <!-- ── 02 · Studio ─────────────────────────────────── -->
+  <section class="studio" id="studio" aria-labelledby="studio-title">
+    <header class="sec-head" data-reveal>
+      <span class="sec-head__index line"><span>(02)</span></span>
+      <h2 class="sec-head__title line" id="studio-title"><span>Studio</span></h2>
+      <span class="sec-head__aside line muted"><span>About the practice</span></span>
+      <i class="sec-head__rule" aria-hidden="true"></i>
+    </header>
+
+    <p class="statement" data-statement>
+      We are an independent design studio
+      <span class="pill" data-pill><img src="https://picsum.photos/seed/tdm-pill-1/320/200" alt="" loading="lazy"></span>
+      shaping identities, digital experiences and motion for brands that intend to last
+      <span class="pill" data-pill><img src="https://picsum.photos/seed/tdm-pill-2/320/200" alt="" loading="lazy"></span>
+      — quiet in tone, precise in craft and made to be remembered<i class="dot" aria-hidden="true"></i>
+    </p>
+
+    <div class="studio__grid">
+      <div class="studio__intro" data-reveal>
+        <p class="line"><span>Small by choice.</span></p>
+        <p class="studio__copy">We work closely with a handful of founders and teams each year — from the first idea to the last pixel. Strategy, design and build stay under one roof, so nothing is lost in translation.</p>
+        <a class="link-arrow roll" href="#approach"><span data-text="Our approach">Our approach</span><i aria-hidden="true">↗</i></a>
+      </div>
+
+      <ol class="services" data-services aria-label="Services"></ol>
+    </div>
+  </section>
+
+  <!-- ── 03 · Selected work: a pinned horizontal gallery ── -->
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="work__pin" data-work-pin>
+      <header class="sec-head">
+        <span class="sec-head__index line"><span>(03)</span></span>
+        <h2 class="sec-head__title line" id="work-title"><span>Selected Work</span></h2>
+        <span class="sec-head__aside line muted"><span>2023 — 2026</span></span>
+        <i class="sec-head__rule" aria-hidden="true"></i>
+      </header>
+
+      <div class="work__stage" data-work-stage>
+        <div class="work__track" data-work-track>
+          <div class="wintro" data-work-intro>
+            <p class="wintro__title">
+              <span class="line"><span>Selected</span></span>
+              <span class="line"><span>work<i class="dot" aria-hidden="true"></i><sup>(05)</sup></span></span>
+            </p>
+            <p class="wintro__copy">A few recent projects across identity, digital and print — each one started with a conversation and ended with something made to last.</p>
+            <span class="wintro__hint muted">Scroll to explore <i aria-hidden="true">→</i></span>
+          </div>
+          <!-- project columns are rendered here from src/content.js -->
+          <a class="wend" href="#archive" data-work-end data-cursor="Open archive ↗">
+            <span class="wend__label">
+              <span class="line"><span>All</span></span>
+              <span class="line"><span>projects<sup>(12)</sup></span></span>
+            </span>
+            <span class="wend__foot"><span class="muted">The full archive, 2023 — 2026</span><i aria-hidden="true">↗</i></span>
+          </a>
+        </div>
+      </div>
+
+      <footer class="work__foot">
+        <span class="work__count"><b data-work-index>01</b> / <span data-work-total>05</span></span>
+        <i class="work__progress" aria-hidden="true"><i data-work-progress></i></i>
+        <span class="muted">Drag, swipe or scroll</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ── 04 · Archive: every project, filterable, as a grid or a list ── -->
+  <section class="archive" id="archive" aria-labelledby="archive-title">
+    <header class="sec-head">
+      <span class="sec-head__index line"><span>(04)</span></span>
+      <h2 class="sec-head__title line" id="archive-title"><span>Archive</span></h2>
+      <span class="sec-head__aside line muted"><span>All projects</span></span>
+      <i class="sec-head__rule" aria-hidden="true"></i>
+    </header>
+
+    <div class="archive__head">
+      <p class="archive__title" data-archive-title>
+        <span class="line"><span>Every project,</span></span>
+        <span class="line"><span>in one place<i class="dot" aria-hidden="true"></i></span></span>
+      </p>
+    </div>
+
+    <div class="archive__bar" data-archive-bar>
+      <i class="archive__bar-rule" aria-hidden="true"></i>
+      <div class="filters" role="group" aria-label="Filter projects" data-filters></div>
+      <div class="views" role="group" aria-label="View">
+        <button type="button" class="views__btn is-active" data-view="grid" aria-pressed="true">Grid</button>
+        <button type="button" class="views__btn" data-view="list" aria-pressed="false">List</button>
+      </div>
+    </div>
+
+    <div class="agrid" data-agrid></div>
+    <ol class="alist" data-alist hidden></ol>
+  </section>
+
+  <!-- ── 05 · Approach (scatter type) ─────────────────── -->
+  <section class="scatter" id="approach" data-scatter aria-labelledby="approach-title">
+    <div class="scatter__stage" data-scatter-stage>
+      <header class="sec-head">
+        <span class="sec-head__index line"><span>(05)</span></span>
+        <p class="sec-head__title line"><span>Approach</span></p>
+        <span class="sec-head__aside line muted"><span>How we think</span></span>
+        <i class="sec-head__rule" aria-hidden="true"></i>
+      </header>
+      <!-- each sentence ends with the orange dot, so leave the full stop out -->
+      <h2 class="scatter__title" id="approach-title" aria-label="Every brand begins in pieces. We gather them into one clear mark.">
+        <span class="scatter__line" aria-hidden="true"><span data-scatter-a>Every brand begins in pieces</span><i class="dot" data-scatter-dot></i></span>
+        <span class="scatter__line" aria-hidden="true"><span data-scatter-b>We gather them into one clear mark</span><i class="dot scatter__slot" data-scatter-dot-slot></i></span>
+      </h2>
+      <a class="scatter__mark" href="#contact" aria-label="Start a project" data-scatter-mark data-cursor="Start a project ↗">
+        <svg viewBox="0 0 207 207" aria-hidden="true"><g data-scatter-lid style="transform-origin: 103px 103px">
+          <path fill="var(--ink)" d="M176.3 168A100 100 0 1 0 29.7 168L47.5 186.3A87 87 0 0 0 158.5 186.3Z"/>
+          <path fill="var(--paper)" d="M46 41H105A57 57 0 0 1 105 155.100H67Q60 155.100 60 148V66Z"/>
+          <g data-scatter-pupil><circle cx="109.300" cy="95" r="27.500" fill="var(--ink)"/><circle cx="93.300" cy="79.300" r="10" fill="var(--paper)"/></g>
+        </g></svg>
+      </a>
+      <div class="scatter__outro" data-scatter-outro>
+        <p class="line"><span>The Designing Mark brings identity, digital and motion together, so everything a brand says feels like it came from one place.</span></p>
+        <span class="line"><span><a class="link-arrow roll" href="#contact"><span data-text="Start a project">Start a project</span><i aria-hidden="true">↗</i></a></span></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ── 06 · Contact / footer ──────────────────────────── -->
+<footer class="foot" id="contact" aria-labelledby="contact-title">
+  <div class="foot__inner" data-foot-inner>
+    <header class="sec-head">
+      <span class="sec-head__index line"><span>(06)</span></span>
+      <p class="sec-head__title line"><span>Contact</span></p>
+      <span class="sec-head__aside line muted"><span>Let's talk</span></span>
+      <i class="sec-head__rule" aria-hidden="true"></i>
+    </header>
+
+    <div class="foot__cta">
+      <p class="foot__kicker line muted"><span>Have a project in mind?</span></p>
+      <h2 class="foot__title" id="contact-title" data-foot-title>
+        <span class="line"><span>Let's make</span></span>
+        <span class="line"><span>your mark<i class="dot" aria-hidden="true"></i></span></span>
+      </h2>
+      <div class="foot__actions" data-foot-actions>
+        <a class="foot__mail" href="mailto:hello@thedesigningmark.com" data-cursor="Write to us ↗">
+          <span class="roll"><span data-text="hello@thedesigningmark.com">hello@thedesigningmark.com</span></span>
+          <i aria-hidden="true">↗</i>
+        </a>
+        <button type="button" class="foot__copy" data-copy="hello@thedesigningmark.com">Copy email</button>
+      </div>
+    </div>
+
+    <div class="foot__grid" data-foot-grid>
+      <div class="foot__col">
+        <p class="foot__label">Studio</p>
+        <p>Independent design studio<br>Identity, Digital &amp; Motion</p>
+        <p class="muted">Based in India — <time data-clock>--:--</time> IST</p>
+      </div>
+      <div class="foot__col">
+        <p class="foot__label">New business</p>
+        <p><i class="pulse" aria-hidden="true"></i>Now booking Q1 — 2027</p>
+        <a class="foot__link roll" href="mailto:hello@thedesigningmark.com?subject=Intro%20call"><span data-text="Book an intro call ↗">Book an intro call ↗</span></a>
+      </div>
+      <div class="foot__col">
+        <p class="foot__label">Index</p>
+        <ul>
+          <li><a class="foot__link roll" href="#work"><span data-text="Work">Work</span></a></li>
+          <li><a class="foot__link roll" href="#studio"><span data-text="Studio">Studio</span></a></li>
+          <li><a class="foot__link roll" href="#archive"><span data-text="Archive">Archive</span></a></li>
+          <li><a class="foot__link roll" href="#approach"><span data-text="Approach">Approach</span></a></li>
+          <li><a class="foot__link roll" href="#top"><span data-text="Back to top ↑">Back to top ↑</span></a></li>
+        </ul>
+      </div>
+      <!-- filled from `site.socials` in src/content.js; hidden while there are no links -->
+      <div class="foot__col" data-socials hidden>
+        <p class="foot__label">Follow</p>
+        <ul></ul>
+      </div>
+    </div>
+
+    <div class="foot__brand" data-foot-brand>
+      <img class="foot__logo" src="/brand/logo-white.png" alt="" width="64" height="64" data-foot-logo />
+      <p class="wordmark foot__wordmark" aria-label="The Designing Mark" data-foot-wordmark>
+        <span class="wordmark__light" aria-hidden="true" data-split>The Designing</span>
+        <span class="wordmark__bold" aria-hidden="true" data-split>Mark</span><i class="wordmark__dot" aria-hidden="true" data-foot-dot></i>
+      </p>
+    </div>
+
+    <div class="foot__bar">
+      <span>© 2026 The Designing Mark</span>
+      <span class="muted">Designed &amp; built in-house</span>
+      <a class="foot__link roll" href="#top"><span data-text="Back to top ↑">Back to top ↑</span></a>
+    </div>
+  </div>
+</footer>
+
+<!-- ── Project page (filled by src/project.js) ────────── -->
+<div class="case" data-case data-lenis-prevent hidden>
+  <div data-case-content-wrap>
+    <header class="case__bar" data-case-bar>
+      <a class="nav__brand" href="./" data-case-close aria-label="The Designing Mark — home">
+        <img class="nav__logo" src="/brand/logo-ink.png" alt="" width="32" height="32" data-case-logo />
+        <span class="nav__name">The Designing Mark</span>
+      </a>
+      <div class="case__mid">
+        <a class="roll" href="./#archive" data-case-close="#archive"><span data-text="All projects">All projects</span></a>
+        <span class="case__count" data-case-count></span>
+      </div>
+      <button class="case__close" type="button" data-case-close>Close <i aria-hidden="true"></i></button>
+    </header>
+    <article data-case-content aria-labelledby="case-title"></article>
+  </div>
+</div>
+<div class="flight" data-flight aria-hidden="true" hidden>
+  <div class="flight__veil" data-flight-veil></div>
+  <div class="flight__frame" data-flight-frame></div>
+</div>
+
+<!-- ── Menu (small screens) ───────────────────────────── -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" data-menu data-lenis-prevent hidden>
+  <div class="menu__top"><span>The Designing Mark</span><button type="button" data-menu-close>Close</button></div>
+  <nav class="menu__links" aria-label="Menu">
+    <a class="line" href="#work"><span>Work</span></a>
+    <a class="line" href="#studio"><span>Studio</span></a>
+    <a class="line" href="#archive"><span>Archive</span></a>
+    <a class="line" href="#approach"><span>Approach</span></a>
+    <a class="line" href="#contact"><span>Contact</span></a>
+  </nav>
+  <a class="menu__mail" href="mailto:hello@thedesigningmark.com" data-mail>hello@thedesigningmark.com</a>
+</div>
+
+<div class="preview" aria-hidden="true" data-preview><div class="preview__clip" data-preview-clip></div></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
